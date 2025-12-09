@@ -1,0 +1,6 @@
+assets/
+FAS_data/
+*.txt
+*.json
+*.jsonl
+*.md
